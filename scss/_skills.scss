@@ -1,0 +1,41 @@
+.skills-strip {
+  background: $dark;
+  border-top: 1px solid $border-dark;
+  border-bottom: 1px solid $border-dark;
+  padding: 1.25rem 0;
+  overflow: hidden;
+}
+
+.skills-track {
+  display: flex;
+  gap: 0.75rem;
+  overflow-x: auto;
+  padding: 0 1.5rem;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.skill-pill {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: rgba($white, 0.6);
+  background: rgba($white, 0.05);
+  border: 1px solid $border-dark;
+  padding: 0.4rem 1rem;
+  border-radius: $radius-pill;
+  transition: $transition;
+  cursor: default;
+  flex-shrink: 0;
+
+  &:hover {
+    color: $white;
+    background: rgba($primary, 0.12);
+    border-color: rgba($primary, 0.3);
+  }
+}
